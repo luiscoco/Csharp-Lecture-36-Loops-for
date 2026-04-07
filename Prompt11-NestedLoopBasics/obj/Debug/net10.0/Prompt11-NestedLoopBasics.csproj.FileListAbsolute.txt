@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\bin\Debug\net10.0\Prompt11-NestedLoopBasics.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\bin\Debug\net10.0\Prompt11-NestedLoopBasics.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\bin\Debug\net10.0\Prompt11-NestedLoopBasics.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\bin\Debug\net10.0\Prompt11-NestedLoopBasics.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\bin\Debug\net10.0\Prompt11-NestedLoopBasics.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\obj\Debug\net10.0\Prompt11-NestedLoopBasics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\obj\Debug\net10.0\Prompt11-NestedLoopBasics.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\obj\Debug\net10.0\Prompt11-NestedLoopBasics.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\obj\Debug\net10.0\Prompt11-NestedLoopBasics.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\obj\Debug\net10.0\Prompt11-NestedLoopBasics.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\obj\Debug\net10.0\refint\Prompt11-NestedLoopBasics.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\obj\Debug\net10.0\Prompt11-NestedLoopBasics.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\obj\Debug\net10.0\Prompt11-NestedLoopBasics.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt11-NestedLoopBasics\obj\Debug\net10.0\ref\Prompt11-NestedLoopBasics.dll

@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\bin\Debug\net10.0\Prompt08-ContinueExample.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\bin\Debug\net10.0\Prompt08-ContinueExample.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\bin\Debug\net10.0\Prompt08-ContinueExample.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\bin\Debug\net10.0\Prompt08-ContinueExample.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\bin\Debug\net10.0\Prompt08-ContinueExample.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\obj\Debug\net10.0\Prompt08-ContinueExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\obj\Debug\net10.0\Prompt08-ContinueExample.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\obj\Debug\net10.0\Prompt08-ContinueExample.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\obj\Debug\net10.0\Prompt08-ContinueExample.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\obj\Debug\net10.0\Prompt08-ContinueExample.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\obj\Debug\net10.0\refint\Prompt08-ContinueExample.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\obj\Debug\net10.0\Prompt08-ContinueExample.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\obj\Debug\net10.0\Prompt08-ContinueExample.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt08-ContinueExample\obj\Debug\net10.0\ref\Prompt08-ContinueExample.dll

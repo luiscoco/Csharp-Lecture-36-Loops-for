@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\bin\Debug\net10.0\Prompt12-GridGeneration.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\bin\Debug\net10.0\Prompt12-GridGeneration.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\bin\Debug\net10.0\Prompt12-GridGeneration.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\bin\Debug\net10.0\Prompt12-GridGeneration.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\bin\Debug\net10.0\Prompt12-GridGeneration.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\obj\Debug\net10.0\Prompt12-GridGeneration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\obj\Debug\net10.0\Prompt12-GridGeneration.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\obj\Debug\net10.0\Prompt12-GridGeneration.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\obj\Debug\net10.0\Prompt12-GridGeneration.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\obj\Debug\net10.0\Prompt12-GridGeneration.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\obj\Debug\net10.0\refint\Prompt12-GridGeneration.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\obj\Debug\net10.0\Prompt12-GridGeneration.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\obj\Debug\net10.0\Prompt12-GridGeneration.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt12-GridGeneration\obj\Debug\net10.0\ref\Prompt12-GridGeneration.dll

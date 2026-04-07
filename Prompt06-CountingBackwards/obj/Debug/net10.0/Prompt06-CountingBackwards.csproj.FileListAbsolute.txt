@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\bin\Debug\net10.0\Prompt06-CountingBackwards.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\bin\Debug\net10.0\Prompt06-CountingBackwards.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\bin\Debug\net10.0\Prompt06-CountingBackwards.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\bin\Debug\net10.0\Prompt06-CountingBackwards.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\bin\Debug\net10.0\Prompt06-CountingBackwards.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\obj\Debug\net10.0\Prompt06-CountingBackwards.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\obj\Debug\net10.0\Prompt06-CountingBackwards.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\obj\Debug\net10.0\Prompt06-CountingBackwards.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\obj\Debug\net10.0\Prompt06-CountingBackwards.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\obj\Debug\net10.0\Prompt06-CountingBackwards.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\obj\Debug\net10.0\refint\Prompt06-CountingBackwards.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\obj\Debug\net10.0\Prompt06-CountingBackwards.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\obj\Debug\net10.0\Prompt06-CountingBackwards.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt06-CountingBackwards\obj\Debug\net10.0\ref\Prompt06-CountingBackwards.dll

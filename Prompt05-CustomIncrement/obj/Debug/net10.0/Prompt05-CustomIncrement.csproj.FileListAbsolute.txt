@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\bin\Debug\net10.0\Prompt05-CustomIncrement.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\bin\Debug\net10.0\Prompt05-CustomIncrement.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\bin\Debug\net10.0\Prompt05-CustomIncrement.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\bin\Debug\net10.0\Prompt05-CustomIncrement.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\bin\Debug\net10.0\Prompt05-CustomIncrement.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\obj\Debug\net10.0\Prompt05-CustomIncrement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\obj\Debug\net10.0\Prompt05-CustomIncrement.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\obj\Debug\net10.0\Prompt05-CustomIncrement.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\obj\Debug\net10.0\Prompt05-CustomIncrement.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\obj\Debug\net10.0\Prompt05-CustomIncrement.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\obj\Debug\net10.0\refint\Prompt05-CustomIncrement.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\obj\Debug\net10.0\Prompt05-CustomIncrement.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\obj\Debug\net10.0\Prompt05-CustomIncrement.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt05-CustomIncrement\obj\Debug\net10.0\ref\Prompt05-CustomIncrement.dll

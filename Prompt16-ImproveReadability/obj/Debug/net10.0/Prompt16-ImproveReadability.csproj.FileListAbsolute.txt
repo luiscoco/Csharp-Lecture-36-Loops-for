@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\bin\Debug\net10.0\Prompt16-ImproveReadability.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\bin\Debug\net10.0\Prompt16-ImproveReadability.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\bin\Debug\net10.0\Prompt16-ImproveReadability.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\bin\Debug\net10.0\Prompt16-ImproveReadability.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\bin\Debug\net10.0\Prompt16-ImproveReadability.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\obj\Debug\net10.0\Prompt16-ImproveReadability.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\obj\Debug\net10.0\Prompt16-ImproveReadability.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\obj\Debug\net10.0\Prompt16-ImproveReadability.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\obj\Debug\net10.0\Prompt16-ImproveReadability.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\obj\Debug\net10.0\Prompt16-ImproveReadability.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\obj\Debug\net10.0\refint\Prompt16-ImproveReadability.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\obj\Debug\net10.0\Prompt16-ImproveReadability.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\obj\Debug\net10.0\Prompt16-ImproveReadability.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt16-ImproveReadability\obj\Debug\net10.0\ref\Prompt16-ImproveReadability.dll

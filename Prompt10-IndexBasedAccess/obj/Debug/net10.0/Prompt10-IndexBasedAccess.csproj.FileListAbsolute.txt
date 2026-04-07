@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\bin\Debug\net10.0\Prompt10-IndexBasedAccess.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\bin\Debug\net10.0\Prompt10-IndexBasedAccess.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\bin\Debug\net10.0\Prompt10-IndexBasedAccess.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\bin\Debug\net10.0\Prompt10-IndexBasedAccess.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\bin\Debug\net10.0\Prompt10-IndexBasedAccess.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\obj\Debug\net10.0\Prompt10-IndexBasedAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\obj\Debug\net10.0\Prompt10-IndexBasedAccess.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\obj\Debug\net10.0\Prompt10-IndexBasedAccess.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\obj\Debug\net10.0\Prompt10-IndexBasedAccess.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\obj\Debug\net10.0\Prompt10-IndexBasedAccess.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\obj\Debug\net10.0\refint\Prompt10-IndexBasedAccess.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\obj\Debug\net10.0\Prompt10-IndexBasedAccess.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\obj\Debug\net10.0\Prompt10-IndexBasedAccess.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt10-IndexBasedAccess\obj\Debug\net10.0\ref\Prompt10-IndexBasedAccess.dll

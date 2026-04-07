@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\bin\Debug\net10.0\Prompt17-MeaningfulNaming.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\bin\Debug\net10.0\Prompt17-MeaningfulNaming.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\bin\Debug\net10.0\Prompt17-MeaningfulNaming.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\bin\Debug\net10.0\Prompt17-MeaningfulNaming.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\bin\Debug\net10.0\Prompt17-MeaningfulNaming.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\obj\Debug\net10.0\Prompt17-MeaningfulNaming.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\obj\Debug\net10.0\Prompt17-MeaningfulNaming.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\obj\Debug\net10.0\Prompt17-MeaningfulNaming.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\obj\Debug\net10.0\Prompt17-MeaningfulNaming.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\obj\Debug\net10.0\Prompt17-MeaningfulNaming.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\obj\Debug\net10.0\refint\Prompt17-MeaningfulNaming.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\obj\Debug\net10.0\Prompt17-MeaningfulNaming.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\obj\Debug\net10.0\Prompt17-MeaningfulNaming.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt17-MeaningfulNaming\obj\Debug\net10.0\ref\Prompt17-MeaningfulNaming.dll

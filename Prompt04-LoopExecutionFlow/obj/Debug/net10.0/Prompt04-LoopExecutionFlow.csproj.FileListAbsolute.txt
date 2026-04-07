@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\bin\Debug\net10.0\Prompt04-LoopExecutionFlow.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\bin\Debug\net10.0\Prompt04-LoopExecutionFlow.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\bin\Debug\net10.0\Prompt04-LoopExecutionFlow.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\bin\Debug\net10.0\Prompt04-LoopExecutionFlow.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\bin\Debug\net10.0\Prompt04-LoopExecutionFlow.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\obj\Debug\net10.0\Prompt04-LoopExecutionFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\obj\Debug\net10.0\Prompt04-LoopExecutionFlow.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\obj\Debug\net10.0\Prompt04-LoopExecutionFlow.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\obj\Debug\net10.0\Prompt04-LoopExecutionFlow.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\obj\Debug\net10.0\Prompt04-LoopExecutionFlow.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\obj\Debug\net10.0\refint\Prompt04-LoopExecutionFlow.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\obj\Debug\net10.0\Prompt04-LoopExecutionFlow.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\obj\Debug\net10.0\Prompt04-LoopExecutionFlow.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt04-LoopExecutionFlow\obj\Debug\net10.0\ref\Prompt04-LoopExecutionFlow.dll

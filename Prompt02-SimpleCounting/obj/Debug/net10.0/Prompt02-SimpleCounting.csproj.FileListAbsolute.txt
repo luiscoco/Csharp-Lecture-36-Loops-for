@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\bin\Debug\net10.0\Prompt02-SimpleCounting.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\bin\Debug\net10.0\Prompt02-SimpleCounting.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\bin\Debug\net10.0\Prompt02-SimpleCounting.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\bin\Debug\net10.0\Prompt02-SimpleCounting.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\bin\Debug\net10.0\Prompt02-SimpleCounting.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\obj\Debug\net10.0\Prompt02-SimpleCounting.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\obj\Debug\net10.0\Prompt02-SimpleCounting.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\obj\Debug\net10.0\Prompt02-SimpleCounting.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\obj\Debug\net10.0\Prompt02-SimpleCounting.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\obj\Debug\net10.0\Prompt02-SimpleCounting.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\obj\Debug\net10.0\refint\Prompt02-SimpleCounting.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\obj\Debug\net10.0\Prompt02-SimpleCounting.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\obj\Debug\net10.0\Prompt02-SimpleCounting.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt02-SimpleCounting\obj\Debug\net10.0\ref\Prompt02-SimpleCounting.dll

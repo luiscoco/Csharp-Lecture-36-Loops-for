@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\bin\Debug\net10.0\Prompt07-BreakExample.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\bin\Debug\net10.0\Prompt07-BreakExample.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\bin\Debug\net10.0\Prompt07-BreakExample.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\bin\Debug\net10.0\Prompt07-BreakExample.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\bin\Debug\net10.0\Prompt07-BreakExample.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\obj\Debug\net10.0\Prompt07-BreakExample.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\obj\Debug\net10.0\Prompt07-BreakExample.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\obj\Debug\net10.0\Prompt07-BreakExample.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\obj\Debug\net10.0\Prompt07-BreakExample.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\obj\Debug\net10.0\Prompt07-BreakExample.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\obj\Debug\net10.0\refint\Prompt07-BreakExample.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\obj\Debug\net10.0\Prompt07-BreakExample.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\obj\Debug\net10.0\Prompt07-BreakExample.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt07-BreakExample\obj\Debug\net10.0\ref\Prompt07-BreakExample.dll

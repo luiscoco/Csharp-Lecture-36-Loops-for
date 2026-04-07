@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt09-ArrayIteration/1.0.0": {
+        "runtime": {
+          "Prompt09-ArrayIteration.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt09-ArrayIteration/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

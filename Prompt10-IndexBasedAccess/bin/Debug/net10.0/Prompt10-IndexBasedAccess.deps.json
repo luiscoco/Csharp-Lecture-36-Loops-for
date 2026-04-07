@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Prompt10-IndexBasedAccess/1.0.0": {
+        "runtime": {
+          "Prompt10-IndexBasedAccess.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Prompt10-IndexBasedAccess/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

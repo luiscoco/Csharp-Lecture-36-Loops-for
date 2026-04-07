@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\bin\Debug\net10.0\Prompt09-ArrayIteration.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\bin\Debug\net10.0\Prompt09-ArrayIteration.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\bin\Debug\net10.0\Prompt09-ArrayIteration.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\bin\Debug\net10.0\Prompt09-ArrayIteration.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\bin\Debug\net10.0\Prompt09-ArrayIteration.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\obj\Debug\net10.0\Prompt09-ArrayIteration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\obj\Debug\net10.0\Prompt09-ArrayIteration.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\obj\Debug\net10.0\Prompt09-ArrayIteration.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\obj\Debug\net10.0\Prompt09-ArrayIteration.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\obj\Debug\net10.0\Prompt09-ArrayIteration.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\obj\Debug\net10.0\refint\Prompt09-ArrayIteration.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\obj\Debug\net10.0\Prompt09-ArrayIteration.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\obj\Debug\net10.0\Prompt09-ArrayIteration.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt09-ArrayIteration\obj\Debug\net10.0\ref\Prompt09-ArrayIteration.dll

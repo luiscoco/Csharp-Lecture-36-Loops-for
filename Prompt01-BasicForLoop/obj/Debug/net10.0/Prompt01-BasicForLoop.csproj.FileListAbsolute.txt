@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\bin\Debug\net10.0\Prompt01-BasicForLoop.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\bin\Debug\net10.0\Prompt01-BasicForLoop.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\bin\Debug\net10.0\Prompt01-BasicForLoop.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\bin\Debug\net10.0\Prompt01-BasicForLoop.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\bin\Debug\net10.0\Prompt01-BasicForLoop.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\obj\Debug\net10.0\Prompt01-BasicForLoop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\obj\Debug\net10.0\Prompt01-BasicForLoop.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\obj\Debug\net10.0\Prompt01-BasicForLoop.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\obj\Debug\net10.0\Prompt01-BasicForLoop.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\obj\Debug\net10.0\Prompt01-BasicForLoop.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\obj\Debug\net10.0\refint\Prompt01-BasicForLoop.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\obj\Debug\net10.0\Prompt01-BasicForLoop.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\obj\Debug\net10.0\Prompt01-BasicForLoop.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt01-BasicForLoop\obj\Debug\net10.0\ref\Prompt01-BasicForLoop.dll

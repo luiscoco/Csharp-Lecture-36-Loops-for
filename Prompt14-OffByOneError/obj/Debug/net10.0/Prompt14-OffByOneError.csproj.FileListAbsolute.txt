@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\bin\Debug\net10.0\Prompt14-OffByOneError.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\bin\Debug\net10.0\Prompt14-OffByOneError.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\bin\Debug\net10.0\Prompt14-OffByOneError.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\bin\Debug\net10.0\Prompt14-OffByOneError.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\bin\Debug\net10.0\Prompt14-OffByOneError.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\obj\Debug\net10.0\Prompt14-OffByOneError.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\obj\Debug\net10.0\Prompt14-OffByOneError.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\obj\Debug\net10.0\Prompt14-OffByOneError.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\obj\Debug\net10.0\Prompt14-OffByOneError.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\obj\Debug\net10.0\Prompt14-OffByOneError.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\obj\Debug\net10.0\refint\Prompt14-OffByOneError.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\obj\Debug\net10.0\Prompt14-OffByOneError.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\obj\Debug\net10.0\Prompt14-OffByOneError.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt14-OffByOneError\obj\Debug\net10.0\ref\Prompt14-OffByOneError.dll

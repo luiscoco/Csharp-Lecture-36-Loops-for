@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\bin\Debug\net10.0\Prompt13-InfiniteLoopProblem.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\bin\Debug\net10.0\Prompt13-InfiniteLoopProblem.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\bin\Debug\net10.0\Prompt13-InfiniteLoopProblem.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\bin\Debug\net10.0\Prompt13-InfiniteLoopProblem.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\bin\Debug\net10.0\Prompt13-InfiniteLoopProblem.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\obj\Debug\net10.0\Prompt13-InfiniteLoopProblem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\obj\Debug\net10.0\Prompt13-InfiniteLoopProblem.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\obj\Debug\net10.0\Prompt13-InfiniteLoopProblem.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\obj\Debug\net10.0\Prompt13-InfiniteLoopProblem.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\obj\Debug\net10.0\Prompt13-InfiniteLoopProblem.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\obj\Debug\net10.0\refint\Prompt13-InfiniteLoopProblem.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\obj\Debug\net10.0\Prompt13-InfiniteLoopProblem.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\obj\Debug\net10.0\Prompt13-InfiniteLoopProblem.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt13-InfiniteLoopProblem\obj\Debug\net10.0\ref\Prompt13-InfiniteLoopProblem.dll

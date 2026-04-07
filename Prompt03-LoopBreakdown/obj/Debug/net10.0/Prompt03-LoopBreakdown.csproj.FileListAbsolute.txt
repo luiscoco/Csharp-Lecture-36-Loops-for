@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\bin\Debug\net10.0\Prompt03-LoopBreakdown.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\bin\Debug\net10.0\Prompt03-LoopBreakdown.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\bin\Debug\net10.0\Prompt03-LoopBreakdown.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\bin\Debug\net10.0\Prompt03-LoopBreakdown.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\bin\Debug\net10.0\Prompt03-LoopBreakdown.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\obj\Debug\net10.0\Prompt03-LoopBreakdown.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\obj\Debug\net10.0\Prompt03-LoopBreakdown.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\obj\Debug\net10.0\Prompt03-LoopBreakdown.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\obj\Debug\net10.0\Prompt03-LoopBreakdown.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\obj\Debug\net10.0\Prompt03-LoopBreakdown.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\obj\Debug\net10.0\refint\Prompt03-LoopBreakdown.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\obj\Debug\net10.0\Prompt03-LoopBreakdown.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\obj\Debug\net10.0\Prompt03-LoopBreakdown.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt03-LoopBreakdown\obj\Debug\net10.0\ref\Prompt03-LoopBreakdown.dll

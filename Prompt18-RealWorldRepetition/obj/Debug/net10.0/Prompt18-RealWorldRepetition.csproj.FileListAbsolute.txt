@@ -1,0 +1,14 @@
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\bin\Debug\net10.0\Prompt18-RealWorldRepetition.exe
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\bin\Debug\net10.0\Prompt18-RealWorldRepetition.deps.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\bin\Debug\net10.0\Prompt18-RealWorldRepetition.runtimeconfig.json
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\bin\Debug\net10.0\Prompt18-RealWorldRepetition.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\bin\Debug\net10.0\Prompt18-RealWorldRepetition.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\obj\Debug\net10.0\Prompt18-RealWorldRepetition.GeneratedMSBuildEditorConfig.editorconfig
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\obj\Debug\net10.0\Prompt18-RealWorldRepetition.AssemblyInfoInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\obj\Debug\net10.0\Prompt18-RealWorldRepetition.AssemblyInfo.cs
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\obj\Debug\net10.0\Prompt18-RealWorldRepetition.csproj.CoreCompileInputs.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\obj\Debug\net10.0\Prompt18-RealWorldRepetition.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\obj\Debug\net10.0\refint\Prompt18-RealWorldRepetition.dll
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\obj\Debug\net10.0\Prompt18-RealWorldRepetition.pdb
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\obj\Debug\net10.0\Prompt18-RealWorldRepetition.genruntimeconfig.cache
+C:\Learn C#\Practice Prompts\Lecture 36 Loops for\Prompt18-RealWorldRepetition\obj\Debug\net10.0\ref\Prompt18-RealWorldRepetition.dll
